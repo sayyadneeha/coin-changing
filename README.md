@@ -1,29 +1,25 @@
 Coin Changing Problem
 About the Project
 
-The Coin Changing Problem is a programming problem in which we find the minimum number of coins required to make a given amount using available coin denominations.
+The Coin Changing project is a web-based application that demonstrates the coin-changing problem.
 
 Objective
 
-To implement a solution for the Coin Changing Problem.
+To calculate the minimum number of coins required to make a given amount using available coin denominations.
 
+Technologies Used
+HTML
+CSS
+JavaScript
 Algorithm
 
 Dynamic Programming
 
-Example
-
-Available coins: 1, 2, 5
-
-Target amount: 11
-
-Minimum coins required: 3
-
-Explanation: 5 + 5 + 1 = 11
-
-Technologies Used
-Programming Language: (Add your language here)
-Algorithm: Dynamic Programming
+Features
+Enter the required amount.
+Enter available coin denominations.
+Calculate the minimum number of coins.
+Display the result.
 Author
 
 sayyadneeha
